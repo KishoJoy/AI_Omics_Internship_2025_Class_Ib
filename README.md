@@ -1,0 +1,2 @@
+# AI_Omics_Internship_2025_Class_Ib
+Assignment modules
